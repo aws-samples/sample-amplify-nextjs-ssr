@@ -1,0 +1,43 @@
+[
+  {
+    "id": "silly-sourdough",
+    "name": "silly sourdough loaf",
+    "price": 10,
+    "image": "/products/silly-sourdough.png",
+    "summary": "the very flavored one, loaded with all the good stuff.",
+    "description": "Baked in small batches. The dough rises slowly for 18 hours, so the crust is crisp and the inside is soft and chewy. Good for toast, sandwiches and dipping in soup.",
+    "weight": "900 g",
+    "ingredients": ["white flour", "whole wheat flour", "water", "salt", "sourdough starter", "jalapeño", "sharp cheddar", "kalamata olives", "cranberries", "roasted garlic", "rosemary"],
+    "available": true
+  },
+  {
+    "id": "yeast-in-a-jar",
+    "name": "yeast in a jar",
+    "price": 6,
+    "image": "/products/yeast-in-a-jar.png",
+    "summary": "bake your own silliness at home.",
+    "description": "Dried yeast in a reusable jar, enough for about 10 loaves. Keep the jar in a cool, dry place. The jar is yours to keep and refill.",
+    "weight": "110 g",
+    "available": true
+  },
+  {
+    "id": "silly-sourdough-hat",
+    "name": "silly sourdough hat",
+    "price": 22,
+    "image": "/products/silly-sourdough-hat.png",
+    "summary": "keeps your crust warm.",
+    "description": "A soft knit beanie with a loaf patch on the front. It keeps your ears warm at the farmers market.",
+    "sizes": "One size",
+    "available": true
+  },
+  {
+    "id": "oh-so-silly-tee",
+    "name": "oh so silly tee",
+    "price": 28,
+    "image": "/products/oh-so-silly-tee.png",
+    "summary": "for wearing your loaf on your sleeve.",
+    "description": "A soft cotton tee with the Silly Sourdough loaf and the words oh so silly. Runs true to size.",
+    "sizes": "S, M, L, XL",
+    "available": true
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "name": "sample-amplify-nextjs-ssr",
+  "deploy": {
+    "install": "npm ci",
+    // The Next.js adapter runs `npm run build` (next build) and packages the output.
+    "build": "npx @aws-amplifygen3/adapter-nextjs",
+    "output_directory": ".amplify"
+  }
+}
